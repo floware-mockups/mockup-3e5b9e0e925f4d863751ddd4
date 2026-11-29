@@ -1,0 +1,257 @@
+{
+  "title": "Sportello cittadino — pratiche e scadenze",
+  "description": "Consulta le richieste inviate allo sportello, verifica il loro stato e tieni sotto controllo le scadenze.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste allo sportello",
+      "description": "Elenco delle pratiche ricevute, con stato e scadenza.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "18"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "7"
+        },
+        {
+          "label": "In attesa di integrazione",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze entro 7 giorni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data richiesta",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2025-051",
+          "Attestazione di residenza",
+          "12/05/2025",
+          "26/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-052",
+          "Accesso atti",
+          "13/05/2025",
+          "27/05/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-053",
+          "Occupazione suolo",
+          "14/05/2025",
+          "28/05/2025",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-054",
+          "Iscrizione mensa",
+          "15/05/2025",
+          "29/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-055",
+          "Concessione sala civica",
+          "16/05/2025",
+          "30/05/2025",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-056",
+          "Rilascio copia documento",
+          "17/05/2025",
+          "31/05/2025",
+          "Completata"
+        ],
+        [
+          "SP-2025-057",
+          "Segnalazione illuminazione",
+          "18/05/2025",
+          "01/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-058",
+          "Richiesta appuntamento",
+          "19/05/2025",
+          "02/06/2025",
+          "In attesa di integrazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data richiesta",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "in-lavorazione",
+      "title": "Pratiche in lavorazione",
+      "description": "Richieste assegnate agli uffici e in corso di verifica.",
+      "metrics": [
+        {
+          "label": "Pratiche in corso",
+          "value": "7"
+        },
+        {
+          "label": "Con scadenza ravvicinata",
+          "value": "3"
+        },
+        {
+          "label": "Completate oggi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2025-041",
+          "Attestazione di residenza",
+          "Nubi Anagrafe",
+          "22/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-044",
+          "Concessione sala civica",
+          "Vela Spazi",
+          "23/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-046",
+          "Accesso atti",
+          "Lumo Archivio",
+          "24/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-047",
+          "Iscrizione mensa",
+          "Nubi Servizi",
+          "25/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-049",
+          "Segnalazione illuminazione",
+          "Vela Territorio",
+          "26/05/2025",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-050",
+          "Rilascio copia documento",
+          "Lumo Archivio",
+          "27/05/2025",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Ufficio assegnato",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenze",
+      "title": "Scadenze prossime",
+      "description": "Pratiche ordinate per data limite e priorità di gestione.",
+      "metrics": [
+        {
+          "label": "Entro 3 giorni",
+          "value": "2"
+        },
+        {
+          "label": "Entro 7 giorni",
+          "value": "5"
+        },
+        {
+          "label": "Scadenze superate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Giorni residui",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "SP-2025-061",
+          "Occupazione suolo",
+          "21/05/2025",
+          "1",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-062",
+          "Richiesta appuntamento",
+          "22/05/2025",
+          "2",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-063",
+          "Attestazione di residenza",
+          "24/05/2025",
+          "4",
+          "In attesa di integrazione"
+        ],
+        [
+          "SP-2025-064",
+          "Accesso atti",
+          "25/05/2025",
+          "5",
+          "In lavorazione"
+        ],
+        [
+          "SP-2025-065",
+          "Concessione sala civica",
+          "26/05/2025",
+          "6",
+          "Ricevuta"
+        ],
+        [
+          "SP-2025-066",
+          "Iscrizione mensa",
+          "27/05/2025",
+          "7",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Servizio richiesto",
+        "Data scadenza",
+        "Giorni residui",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "sportello"
+}
